@@ -1,0 +1,16 @@
+[project]
+name = "pid-autotune-sim"
+version = "0.1.0"
+description = "Relay-feedback PID autotuning and tuning-rule comparison on simulated industrial processes"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.26"]
+
+[project.scripts]
+pid-autotune = "pid_autotune.cli:main"
+
+[tool.setuptools]
+packages = ["pid_autotune"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
